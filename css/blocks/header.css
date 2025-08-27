@@ -1,0 +1,131 @@
+.header {
+    padding: 22px 0;
+    background-color: rgba(239, 237, 231, 1);
+    display: flex;
+    align-items: center;
+    position: relative;
+    min-height: 80px;
+}
+
+.header__wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header__btn-menu {
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 10px;
+    cursor: pointer;
+    background-color: transparent;
+    padding: 0;
+}
+
+.header__wrapper-right {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+}
+
+.header__language-link {
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 18px;
+    color: rgba(9, 9, 9, 1);
+    cursor: pointer;
+}
+
+.header__btn-like {
+    border: none;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 20px;
+    padding: 0;
+    cursor: pointer;
+    color: rgba(172, 131, 97, 1);
+    position: relative;
+}
+
+
+.header__icon-like {
+    position: absolute;
+    z-index: 1;
+}
+
+.header__btn-text {
+    font-size: 10px;
+    font-weight: 300;
+    line-height: 12px;
+    color: rgba(255, 255, 255, 1);
+    z-index: 2;
+}
+
+.header__phone {
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 18px;
+    color: rgba(9, 9, 9, 1);
+}
+
+/*Кнопки под шапкой */
+
+.header__options {
+    position: absolute;
+    top: 0;
+    left: 35.40%;
+}
+
+.header__btn-options {
+    box-shadow: 0px 2px 20px 0px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    width: 420px;
+    min-height: 90px;
+    border-radius: 0 0 20px 20px;
+    overflow: hidden;
+}
+
+.header__btn-content {
+    width: 50%;
+    min-height: 90px;
+    background-color: rgba(255, 255, 255, 1);
+    padding: 29px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border: none;
+    cursor: pointer;
+    color: rgba(239, 237, 231, 1);
+}
+
+.header__btn-content--active {
+    background-color: rgba(243, 243, 243, 1);
+}
+
+.header__options-text {
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 14px;
+    letter-spacing: -0.5px;
+    color: rgba(172, 131, 97, 1);
+}
+
+.header__btn-content--active .header__options-text {
+    color: rgba(9, 9, 9, 1);
+}
+
+
+
+
+
+
+
+

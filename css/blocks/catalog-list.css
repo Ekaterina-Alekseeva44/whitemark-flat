@@ -1,0 +1,32 @@
+.catalog-list {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	grid-template-rows: min-content;
+	gap: 16px;
+	width: 100%;
+	padding: 20px 0 0 0;
+	margin: 0;
+	list-style: none;
+	z-index: 1;
+}
+
+
+
+.catalog-list__element {
+	border-radius: 100%;
+	width: 60px;
+	height: 60px;
+	
+	align-items: center;
+	justify-content: center;
+	padding: 0;
+	background-color: rgba(172, 131, 97, 1);
+	border: none;
+	position: absolute;
+	top: 158px;
+	left: 120px;
+	cursor: pointer;
+	display: none;
+}
+
+
